@@ -5,5 +5,5 @@ configuration tools, and editor integrations.
 
 - [Workspace and apps](https://github.com/ordonnanzdev/ordonnanz)
 - [Documentation](https://github.com/ordonnanzdev/ordonnanz-docs)
-- [Website source](https://github.com/ordonnanzdev/ordonnanz-website)
+- [Website](https://ordonnanzdev.github.io/) · [Source](https://github.com/ordonnanzdev/ordonnanzdev.github.io)
 - [Editor integrations](https://github.com/ordonnanzdev/ordonnanz-editors)
